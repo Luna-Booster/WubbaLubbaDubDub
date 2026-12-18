@@ -1,4 +1,2 @@
 *.nii.gz binary
 *.nii binary
-*.npy binary
-*.mat binary
